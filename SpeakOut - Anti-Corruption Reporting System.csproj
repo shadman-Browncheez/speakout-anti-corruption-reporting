@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{345C6881-3B54-487A-84B2-0C8DC9B14A13}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>SpeakOut___Anti_Corruption_Reporting_System</RootNamespace>
+    <AssemblyName>SpeakOut - Anti-Corruption Reporting System</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.ConfigurationManager, Version=9.0.0.5, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Configuration.ConfigurationManager.9.0.5\lib\net462\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin\AdminAddInvestigator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminAddInvestigator.Designer.cs">
+      <DependentUpon>AdminAddInvestigator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AdminAddUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminAddUser.Designer.cs">
+      <DependentUpon>AdminAddUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AdminAssignReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminAssignReports.Designer.cs">
+      <DependentUpon>AdminAssignReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AdminDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminDashboard.Designer.cs">
+      <DependentUpon>AdminDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AdminInvestigatorsManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminInvestigatorsManagement.Designer.cs">
+      <DependentUpon>AdminInvestigatorsManagement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AdminMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminMenu.Designer.cs">
+      <DependentUpon>AdminMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AdminReportHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminReportHistory.Designer.cs">
+      <DependentUpon>AdminReportHistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AdminUserManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminUserManagement.Designer.cs">
+      <DependentUpon>AdminUserManagement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AdminViewAllReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminViewAllReports.Designer.cs">
+      <DependentUpon>AdminViewAllReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AssignInvestigatorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\AssignInvestigatorForm.Designer.cs">
+      <DependentUpon>AssignInvestigatorForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Investigator\InvestigatorComments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Investigator\InvestigatorComments.Designer.cs">
+      <DependentUpon>InvestigatorComments.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Investigator\InvestigatorDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Investigator\InvestigatorDashboard.Designer.cs">
+      <DependentUpon>InvestigatorDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Investigator\InvestigatorMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Investigator\InvestigatorMenu.Designer.cs">
+      <DependentUpon>InvestigatorMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Investigator\InvestigatorMyAssignedReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Investigator\InvestigatorMyAssignedReports.Designer.cs">
+      <DependentUpon>InvestigatorMyAssignedReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Investigator\InvestigatorProgressHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Investigator\InvestigatorProgressHistory.Designer.cs">
+      <DependentUpon>InvestigatorProgressHistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Investigator\InvestigatorReportReview.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Investigator\InvestigatorReportReview.Designer.cs">
+      <DependentUpon>InvestigatorReportReview.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Investigator\InvestigatorViewAttachments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Investigator\InvestigatorViewAttachments.Designer.cs">
+      <DependentUpon>InvestigatorViewAttachments.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Registration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Registration.Designer.cs">
+      <DependentUpon>Registration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reporter\ReporterComments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reporter\ReporterComments.Designer.cs">
+      <DependentUpon>ReporterComments.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reporter\ReporterDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reporter\ReporterDashboard.Designer.cs">
+      <DependentUpon>ReporterDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reporter\ReporterMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reporter\ReporterMenu.Designer.cs">
+      <DependentUpon>ReporterMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reporter\ReporterMyReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reporter\ReporterMyReports.Designer.cs">
+      <DependentUpon>ReporterMyReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reporter\ReporterMySubmittedEvidence.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reporter\ReporterMySubmittedEvidence.Designer.cs">
+      <DependentUpon>ReporterMySubmittedEvidence.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reporter\ReportStatusTracker.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reporter\ReportStatusTracker.Designer.cs">
+      <DependentUpon>ReportStatusTracker.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reporter\ReporterSubmitNewReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reporter\ReporterSubmitNewReport.Designer.cs">
+      <DependentUpon>ReporterSubmitNewReport.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Admin\AdminAddInvestigator.resx">
+      <DependentUpon>AdminAddInvestigator.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\AdminAddUser.resx">
+      <DependentUpon>AdminAddUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\AdminAssignReports.resx">
+      <DependentUpon>AdminAssignReports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\AdminDashboard.resx">
+      <DependentUpon>AdminDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\AdminInvestigatorsManagement.resx">
+      <DependentUpon>AdminInvestigatorsManagement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\AdminMenu.resx">
+      <DependentUpon>AdminMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\AdminReportHistory.resx">
+      <DependentUpon>AdminReportHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\AdminUserManagement.resx">
+      <DependentUpon>AdminUserManagement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\AdminViewAllReports.resx">
+      <DependentUpon>AdminViewAllReports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\AssignInvestigatorForm.resx">
+      <DependentUpon>AssignInvestigatorForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Investigator\InvestigatorComments.resx">
+      <DependentUpon>InvestigatorComments.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Investigator\InvestigatorDashboard.resx">
+      <DependentUpon>InvestigatorDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Investigator\InvestigatorMenu.resx">
+      <DependentUpon>InvestigatorMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Investigator\InvestigatorMyAssignedReports.resx">
+      <DependentUpon>InvestigatorMyAssignedReports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Investigator\InvestigatorProgressHistory.resx">
+      <DependentUpon>InvestigatorProgressHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Investigator\InvestigatorReportReview.resx">
+      <DependentUpon>InvestigatorReportReview.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Investigator\InvestigatorViewAttachments.resx">
+      <DependentUpon>InvestigatorViewAttachments.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Registration.resx">
+      <DependentUpon>Registration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reporter\ReporterComments.resx">
+      <DependentUpon>ReporterComments.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reporter\ReporterDashboard.resx">
+      <DependentUpon>ReporterDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reporter\ReporterMenu.resx">
+      <DependentUpon>ReporterMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reporter\ReporterMyReports.resx">
+      <DependentUpon>ReporterMyReports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reporter\ReporterMySubmittedEvidence.resx">
+      <DependentUpon>ReporterMySubmittedEvidence.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reporter\ReportStatusTracker.resx">
+      <DependentUpon>ReportStatusTracker.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reporter\ReporterSubmitNewReport.resx">
+      <DependentUpon>ReporterSubmitNewReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\24-hours-service.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\padlock.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dashboard.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\abstract-blue-geometric-shapes-background.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-email-48.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

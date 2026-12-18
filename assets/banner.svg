@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f4c81"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient>
+ <radialGradient id="r" cx="0.85" cy="0.2" r="0.6"><stop offset="0" stop-color="#fff" stop-opacity="0.25"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+ <pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fff" fill-opacity="0.10"/></pattern>
+</defs>
+<rect width="1280" height="320" rx="24" fill="url(#g)"/>
+<rect width="1280" height="320" rx="24" fill="url(#d)"/>
+<rect width="1280" height="320" rx="24" fill="url(#r)"/>
+<circle cx="1120" cy="160" r="112" fill="#fff" fill-opacity="0.12"/>
+<circle cx="1120" cy="160" r="84" fill="#fff" fill-opacity="0.14"/>
+<text x="1120" y="190" text-anchor="middle" font-size="84">🛡️</text>
+<text x="80" y="120" font-size="58" font-weight="800" fill="#fff">SpeakOut</text>
+<text x="82" y="172" font-size="24" fill="#fff" fill-opacity="0.9">Anti-corruption reporting system with anonymous reports &amp; case tracking</text>
+<g transform="translate(80,228)"><rect width="57" height="40" rx="20" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.35"/><text x="28.5" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">C#</text></g><g transform="translate(151,228)"><rect width="120" height="40" rx="20" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.35"/><text x="60.0" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">WinForms</text></g><g transform="translate(285,228)"><rect width="120" height="40" rx="20" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.35"/><text x="60.0" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">.NET 4.8</text></g><g transform="translate(419,228)"><rect width="141" height="40" rx="20" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.35"/><text x="70.5" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">SQL Server</text></g>
+</svg>
